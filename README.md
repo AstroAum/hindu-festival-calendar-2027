@@ -1,8 +1,8 @@
 # Hindu festival calendar 2027, city by city
 
-The day each major Hindu festival of 2027 is kept in **164 cities** in India and abroad — worked out from each city's own sunrise and time zone, the way the panchang does it. Diwali 2027 is **Thursday 28 October** in New York, London and Toronto, and **Friday 29 October** in India.
+The day each major Hindu festival of 2027 is kept in **234 cities** in India and abroad — worked out from each city's own sunrise and time zone, the way the panchang does it. Diwali 2027 is **Thursday 28 October** in New York, London and Toronto, and **Friday 29 October** in India.
 
-Made by [AstroAum](https://www.astroaum.in/hindu-festivals-2027). Free to use under CC BY 4.0 — see [Credit](#credit).
+Made by [AstroAum](https://www.astroaum.in/hindu-festivals-2027). Free to use under CC BY 4.0 — see [Credit](#credit). Archived with a DOI on Zenodo: [10.5281/zenodo.25628788](https://doi.org/10.5281/zenodo.25628788) · also on [Kaggle](https://www.kaggle.com/datasets/astroaum/hindu-festival-dates-2027-by-city-234-cities) and [Hugging Face](https://huggingface.co/datasets/AstroAUmin/hindu-festival-dates-2027).
 
 ## Files
 
