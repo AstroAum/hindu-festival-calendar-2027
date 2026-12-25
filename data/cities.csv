@@ -1,22 +1,14 @@
 city_slug,city,state_or_country,latitude,longitude,time_zone,calendar_page
 delhi,Delhi,Delhi,28.6139,77.209,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-noida,Noida,Uttar Pradesh,28.5355,77.391,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-gurugram,Gurugram,Haryana,28.4595,77.0266,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-ghaziabad,Ghaziabad,Uttar Pradesh,28.6692,77.4538,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-faridabad,Faridabad,Haryana,28.4089,77.3178,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 chandigarh,Chandigarh,Chandigarh,30.7333,76.7794,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-mohali,Mohali,Punjab,30.7046,76.7179,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 ludhiana,Ludhiana,Punjab,30.901,75.8573,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 amritsar,Amritsar,Punjab,31.634,74.8723,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 jalandhar,Jalandhar,Punjab,31.326,75.5762,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 patiala,Patiala,Punjab,30.3398,76.3869,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 bathinda,Bathinda,Punjab,30.211,74.9455,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 panipat,Panipat,Haryana,29.3909,76.9635,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-karnal,Karnal,Haryana,29.6857,76.9905,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-ambala,Ambala,Haryana,30.3782,76.7767,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 hisar,Hisar,Haryana,29.1492,75.7217,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 rohtak,Rohtak,Haryana,28.8955,76.6066,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-sonipat,Sonipat,Haryana,28.9931,77.0151,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 jammu,Jammu,Jammu & Kashmir,32.7266,74.857,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 srinagar,Srinagar,Jammu & Kashmir,34.0837,74.7973,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 shimla,Shimla,Himachal Pradesh,31.1048,77.1734,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
@@ -46,7 +38,6 @@ mathura,Mathura,Uttar Pradesh,27.4924,77.6737,Asia/Kolkata,https://www.astroaum.
 jhansi,Jhansi,Uttar Pradesh,25.4484,78.5685,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 ayodhya,Ayodhya,Uttar Pradesh,26.7922,82.1998,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 saharanpur,Saharanpur,Uttar Pradesh,29.968,77.5552,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-muzaffarnagar,Muzaffarnagar,Uttar Pradesh,29.4727,77.7085,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 firozabad,Firozabad,Uttar Pradesh,27.1592,78.3957,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 indore,Indore,Madhya Pradesh,22.7196,75.8577,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 bhopal,Bhopal,Madhya Pradesh,23.2599,77.4126,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
@@ -63,7 +54,6 @@ darbhanga,Darbhanga,Bihar,26.1542,85.8918,Asia/Kolkata,https://www.astroaum.in/h
 purnia,Purnia,Bihar,25.7771,87.4753,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 begusarai,Begusarai,Bihar,25.4182,86.1272,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 arrah,Arrah,Bihar,25.556,84.6603,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-chhapra,Chhapra,Bihar,25.7796,84.7499,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 siwan,Siwan,Bihar,26.2196,84.3567,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 motihari,Motihari,Bihar,26.655,84.918,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 sitamarhi,Sitamarhi,Bihar,26.5952,85.4808,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
@@ -74,13 +64,11 @@ bokaro,Bokaro,Jharkhand,23.6693,86.1511,Asia/Kolkata,https://www.astroaum.in/hin
 deoghar,Deoghar,Jharkhand,24.4852,86.6948,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 raipur,Raipur,Chhattisgarh,21.2514,81.6296,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 bilaspur,Bilaspur,Chhattisgarh,22.0797,82.1409,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-bhilai,Bhilai,Chhattisgarh,21.1938,81.3509,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 ahmedabad,Ahmedabad,Gujarat,23.0225,72.5714,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 surat,Surat,Gujarat,21.1702,72.8311,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 vadodara,Vadodara,Gujarat,22.3072,73.1812,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 rajkot,Rajkot,Gujarat,22.3039,70.8022,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 mumbai,Mumbai,Maharashtra,19.076,72.8777,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
-thane,Thane,Maharashtra,19.2183,72.9781,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 pune,Pune,Maharashtra,18.5204,73.8567,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 nagpur,Nagpur,Maharashtra,21.1458,79.0882,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 nashik,Nashik,Maharashtra,19.9975,73.7898,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
@@ -94,6 +82,71 @@ chennai,Chennai,Tamil Nadu,13.0827,80.2707,Asia/Kolkata,https://www.astroaum.in/
 kochi,Kochi,Kerala,9.9312,76.2673,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 visakhapatnam,Visakhapatnam,Andhra Pradesh,17.6868,83.2185,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 panaji,Panaji,Goa,15.4909,73.8278,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+coimbatore,Coimbatore,Tamil Nadu,11.0168,76.9558,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+madurai,Madurai,Tamil Nadu,9.9252,78.1198,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+tiruchirappalli,Tiruchirappalli,Tamil Nadu,10.7905,78.7047,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+salem,Salem,Tamil Nadu,11.6643,78.146,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+tirunelveli,Tirunelveli,Tamil Nadu,8.7139,77.7567,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+vellore,Vellore,Tamil Nadu,12.9165,79.1325,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+thanjavur,Thanjavur,Tamil Nadu,10.787,79.1378,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+puducherry,Puducherry,Puducherry,11.9416,79.8083,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+thiruvananthapuram,Thiruvananthapuram,Kerala,8.5241,76.9366,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+kozhikode,Kozhikode,Kerala,11.2588,75.7804,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+thrissur,Thrissur,Kerala,10.5276,76.2144,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+kannur,Kannur,Kerala,11.8745,75.3704,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+mysuru,Mysuru,Karnataka,12.2958,76.6394,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+mangaluru,Mangaluru,Karnataka,12.9141,74.856,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+hubballi,Hubballi,Karnataka,15.3647,75.124,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+belagavi,Belagavi,Karnataka,15.8497,74.4977,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+kalaburagi,Kalaburagi,Karnataka,17.3297,76.8343,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+davanagere,Davanagere,Karnataka,14.4644,75.9218,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+shivamogga,Shivamogga,Karnataka,13.9299,75.5681,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+vijayawada,Vijayawada,Andhra Pradesh,16.5062,80.648,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+tirupati,Tirupati,Andhra Pradesh,13.6288,79.4192,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+nellore,Nellore,Andhra Pradesh,14.4426,79.9865,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+kurnool,Kurnool,Andhra Pradesh,15.8281,78.0373,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+rajahmundry,Rajahmundry,Andhra Pradesh,17.0005,81.804,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+anantapur,Anantapur,Andhra Pradesh,14.6819,77.6006,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+warangal,Warangal,Telangana,17.9689,79.5941,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+karimnagar,Karimnagar,Telangana,18.4386,79.1288,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+nizamabad,Nizamabad,Telangana,18.6725,78.0941,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+rourkela,Rourkela,Odisha,22.2604,84.8536,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+sambalpur,Sambalpur,Odisha,21.4669,83.9812,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+berhampur,Berhampur,Odisha,19.315,84.7941,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+balasore,Balasore,Odisha,21.4934,86.9135,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+dibrugarh,Dibrugarh,Assam,27.4728,94.912,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+silchar,Silchar,Assam,24.8333,92.7789,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+jorhat,Jorhat,Assam,26.7509,94.2037,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+shillong,Shillong,Meghalaya,25.5788,91.8933,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+agartala,Agartala,Tripura,23.8315,91.2868,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+imphal,Imphal,Manipur,24.817,93.9368,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+aizawl,Aizawl,Mizoram,23.7271,92.7176,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+kohima,Kohima,Nagaland,25.6747,94.11,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+itanagar,Itanagar,Arunachal Pradesh,27.0844,93.6053,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+gangtok,Gangtok,Sikkim,27.3389,88.6065,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+durgapur,Durgapur,West Bengal,23.5204,87.3119,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+kharagpur,Kharagpur,West Bengal,22.346,87.232,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+malda,Malda,West Bengal,25.0108,88.1411,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+aurangabad,Chhatrapati Sambhajinagar,Maharashtra,19.8762,75.3433,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+solapur,Solapur,Maharashtra,17.6599,75.9064,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+kolhapur,Kolhapur,Maharashtra,16.705,74.2433,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+amravati,Amravati,Maharashtra,20.9374,77.7796,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+nanded,Nanded,Maharashtra,19.1383,77.321,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+bhavnagar,Bhavnagar,Gujarat,21.7645,72.1519,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+jamnagar,Jamnagar,Gujarat,22.4707,70.0577,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+junagadh,Junagadh,Gujarat,21.5222,70.4579,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+dwarka,Dwarka,Gujarat,22.2394,68.9678,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+ratlam,Ratlam,Madhya Pradesh,23.3315,75.0367,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+jagdalpur,Jagdalpur,Chhattisgarh,19.0748,82.008,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+azamgarh,Azamgarh,Uttar Pradesh,26.0739,83.1859,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+etawah,Etawah,Uttar Pradesh,26.7856,79.0158,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+dharamshala,Dharamshala,Himachal Pradesh,32.219,76.3234,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+mandi,Mandi,Himachal Pradesh,31.7084,76.9318,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+pathankot,Pathankot,Punjab,32.2643,75.6421,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+jaisalmer,Jaisalmer,Rajasthan,26.9157,70.9083,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+port-blair,Port Blair,Andaman and Nicobar Islands,11.6234,92.7265,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+leh,Leh,Ladakh,34.1526,77.5771,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
+hazaribagh,Hazaribagh,Jharkhand,23.9966,85.3691,Asia/Kolkata,https://www.astroaum.in/hindu-festivals-2027
 new-york,New York,USA,40.7128,-74.006,America/New_York,https://www.astroaum.in/hindu-festivals-2027/usa
 new-jersey,New Jersey,USA,40.5187,-74.4121,America/New_York,https://www.astroaum.in/hindu-festivals-2027/usa
 chicago,Chicago,USA,41.8781,-87.6298,America/Chicago,https://www.astroaum.in/hindu-festivals-2027/usa
@@ -116,21 +169,17 @@ austin,Austin,USA,30.2672,-97.7431,America/Chicago,https://www.astroaum.in/hindu
 phoenix,Phoenix,USA,33.4483,-112.0739,America/Phoenix,https://www.astroaum.in/hindu-festivals-2027/usa
 san-diego,San Diego,USA,32.715,-117.1625,America/Los_Angeles,https://www.astroaum.in/hindu-festivals-2027/usa
 toronto,Toronto,Canada,43.6532,-79.3832,America/Toronto,https://www.astroaum.in/hindu-festivals-2027/canada
-brampton,Brampton,Canada,43.7315,-79.7624,America/Toronto,https://www.astroaum.in/hindu-festivals-2027/canada
-mississauga,Mississauga,Canada,43.6,-79.65,America/Toronto,https://www.astroaum.in/hindu-festivals-2027/canada
 ottawa,Ottawa,Canada,45.4247,-75.695,America/Toronto,https://www.astroaum.in/hindu-festivals-2027/canada
 montreal,Montreal,Canada,45.5033,-73.5868,America/Toronto,https://www.astroaum.in/hindu-festivals-2027/canada
-winnipeg,Winnipeg,Canada,49.8956,-97.1386,America/Winnipeg,https://www.astroaum.in/hindu-festivals-2027/canada
-vancouver,Vancouver,Canada,49.2827,-123.1207,America/Vancouver,https://www.astroaum.in/hindu-festivals-2027/canada
-surrey,Surrey,Canada,49.1833,-122.85,America/Vancouver,https://www.astroaum.in/hindu-festivals-2027/canada
-calgary,Calgary,Canada,51.0447,-114.0719,America/Edmonton,https://www.astroaum.in/hindu-festivals-2027/canada
-edmonton,Edmonton,Canada,53.5333,-113.5,America/Edmonton,https://www.astroaum.in/hindu-festivals-2027/canada
+winnipeg,Winnipeg,Canada,49.8956,-97.1386,Etc/GMT+5,https://www.astroaum.in/hindu-festivals-2027/canada
+vancouver,Vancouver,Canada,49.2827,-123.1207,Etc/GMT+7,https://www.astroaum.in/hindu-festivals-2027/canada
+calgary,Calgary,Canada,51.0447,-114.0719,Etc/GMT+6,https://www.astroaum.in/hindu-festivals-2027/canada
+edmonton,Edmonton,Canada,53.5333,-113.5,Etc/GMT+6,https://www.astroaum.in/hindu-festivals-2027/canada
 london,London,UK,51.5074,-0.1278,Europe/London,https://www.astroaum.in/hindu-festivals-2027/uk
 leicester,Leicester,UK,52.6369,-1.1398,Europe/London,https://www.astroaum.in/hindu-festivals-2027/uk
 birmingham,Birmingham,UK,52.4862,-1.8904,Europe/London,https://www.astroaum.in/hindu-festivals-2027/uk
 manchester,Manchester,UK,53.4808,-2.2426,Europe/London,https://www.astroaum.in/hindu-festivals-2027/uk
 leeds,Leeds,UK,53.7975,-1.5436,Europe/London,https://www.astroaum.in/hindu-festivals-2027/uk
-bradford,Bradford,UK,53.7944,-1.7519,Europe/London,https://www.astroaum.in/hindu-festivals-2027/uk
 glasgow,Glasgow,UK,55.8611,-4.25,Europe/London,https://www.astroaum.in/hindu-festivals-2027/uk
 dublin,Dublin,Ireland,53.3497,-6.2603,Europe/Dublin,https://www.astroaum.in/hindu-festivals-2027/ireland
 amsterdam,Amsterdam,Netherlands,52.3728,4.8936,Europe/Amsterdam,https://www.astroaum.in/hindu-festivals-2027/netherlands
@@ -163,3 +212,24 @@ johannesburg,Johannesburg,South Africa,-26.2044,28.0456,Africa/Johannesburg,http
 port-of-spain,Port of Spain,Trinidad and Tobago,10.6667,-61.5167,America/Port_of_Spain,https://www.astroaum.in/hindu-festivals-2027/trinidad-and-tobago
 georgetown,Georgetown,Guyana,6.8058,-58.1508,America/Guyana,https://www.astroaum.in/hindu-festivals-2027/guyana
 paramaribo,Paramaribo,Suriname,5.8667,-55.1667,America/Paramaribo,https://www.astroaum.in/hindu-festivals-2027/suriname
+denver,Denver,USA,39.7392,-104.9903,America/Denver,https://www.astroaum.in/hindu-festivals-2027/usa
+miami,Miami,USA,25.7617,-80.1918,America/New_York,https://www.astroaum.in/hindu-festivals-2027/usa
+tampa,Tampa,USA,27.9506,-82.4572,America/New_York,https://www.astroaum.in/hindu-festivals-2027/usa
+pittsburgh,Pittsburgh,USA,40.4406,-79.9959,America/New_York,https://www.astroaum.in/hindu-festivals-2027/usa
+st-louis,St. Louis,USA,38.627,-90.1994,America/Chicago,https://www.astroaum.in/hindu-festivals-2027/usa
+indianapolis,Indianapolis,USA,39.7684,-86.1581,America/Indiana/Indianapolis,https://www.astroaum.in/hindu-festivals-2027/usa
+sacramento,Sacramento,USA,38.5816,-121.4944,America/Los_Angeles,https://www.astroaum.in/hindu-festivals-2027/usa
+kansas-city,Kansas City,USA,39.0997,-94.5786,America/Chicago,https://www.astroaum.in/hindu-festivals-2027/usa
+nashville,Nashville,USA,36.1627,-86.7816,America/Chicago,https://www.astroaum.in/hindu-festivals-2027/usa
+cleveland,Cleveland,USA,41.4993,-81.6944,America/New_York,https://www.astroaum.in/hindu-festivals-2027/usa
+salt-lake-city,Salt Lake City,USA,40.7608,-111.891,America/Denver,https://www.astroaum.in/hindu-festivals-2027/usa
+las-vegas,Las Vegas,USA,36.1699,-115.1398,America/Los_Angeles,https://www.astroaum.in/hindu-festivals-2027/usa
+portland,Portland,USA,45.5152,-122.6784,America/Los_Angeles,https://www.astroaum.in/hindu-festivals-2027/usa
+halifax,Halifax,Canada,44.6488,-63.5752,America/Halifax,https://www.astroaum.in/hindu-festivals-2027/canada
+cardiff,Cardiff,UK,51.4816,-3.1791,Europe/London,https://www.astroaum.in/hindu-festivals-2027/uk
+belfast,Belfast,UK,54.5973,-5.9301,Europe/London,https://www.astroaum.in/hindu-festivals-2027/uk
+berlin,Berlin,Germany,52.52,13.405,Europe/Berlin,https://www.astroaum.in/hindu-festivals-2027/germany
+munich,Munich,Germany,48.1351,11.582,Europe/Berlin,https://www.astroaum.in/hindu-festivals-2027/germany
+cape-town,Cape Town,South Africa,-33.9249,18.4241,Africa/Johannesburg,https://www.astroaum.in/hindu-festivals-2027/south-africa
+penang,Penang,Malaysia,5.4141,100.3288,Asia/Kuala_Lumpur,https://www.astroaum.in/hindu-festivals-2027/malaysia
+jeddah,Jeddah,Saudi Arabia,21.4858,39.1925,Asia/Riyadh,https://www.astroaum.in/hindu-festivals-2027/saudi-arabia
